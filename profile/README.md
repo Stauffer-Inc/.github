@@ -2,9 +2,9 @@
 
 <a href="https://www.stauffer.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/hero-light.svg">
-    <img alt="Stauffer — Creatively Engineering What's Next" src="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/hero-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/hero-light.svg?v=2">
+    <img alt="Stauffer — Creatively Engineering What's Next" src="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/hero-dark.svg?v=2" width="100%">
   </picture>
 </a>
 
@@ -22,7 +22,7 @@ that look great, perform beautifully, and keep delivering long after launch day.
 
 ### ✨ What we do
 
-<picture><img alt="Terminal listing Stauffer's services. Strategy: the clearest path from big ideas to real results. Design: thoughtful, on-brand, built for everyone. Engineering: fast, secure, accessible, made to last. Partnership: we stick around to evolve what we build." src="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/terminal.svg" width="100%"></picture>
+<picture><img alt="Terminal listing Stauffer's services. Strategy: the clearest path from big ideas to real results. Design: thoughtful, on-brand, built for everyone. Engineering: fast, secure, accessible, made to last. Partnership: we stick around to evolve what we build." src="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/terminal.svg?v=2" width="100%"></picture>
 
 ### 🛠️ Our toolkit
 
