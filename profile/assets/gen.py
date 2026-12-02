@@ -7,7 +7,7 @@ out.mkdir(parents=True, exist_ok=True)
 # Wordmark = the masked "S" path + the "TAUFFER™" path (mask is just its bounding box, drop it).
 S, REST = re.findall(r'<path fill-rule="evenodd" clip-rule="evenodd" d="([^"]+)"', logo)
 
-BLUE, NAVY, LIME, LIGHT = "#3d69ff", "#08152c", "#d8ff62", "#eff3f6"
+BLUE, NAVY, LIGHT = "#3d69ff", "#08152c", "#eff3f6"
 REDUCED = "@media (prefers-reduced-motion: reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;fill-opacity:1!important;transform:none!important}}"
 
 def hero(bg, ink, dot, sub):
@@ -84,7 +84,7 @@ for i, (kind, text) in enumerate(SCRIPT + [("cursor", "")]):
         defs.append(f'<clipPath id="c{i}"><rect x="{PAD}" y="{y-18}" height="{LH}" width="0">'
                     f'<animate attributeName="width" values="{vals}" dur="{dur:.2f}s" begin="{t:.2f}s" calcMode="discrete" fill="freeze"/></rect></clipPath>')
         body.append(f'<g opacity="0"><set attributeName="opacity" to="1" begin="{t:.2f}s" fill="freeze"/>'
-                    f'<g clip-path="url(#c{i})"><text x="{PAD}" y="{y}"><tspan fill="{LIME}">$</tspan> <tspan fill="#ffffff">{esc}</tspan></text></g></g>')
+                    f'<g clip-path="url(#c{i})"><text x="{PAD}" y="{y}"><tspan fill="{BLUE}">$</tspan> <tspan fill="#ffffff">{esc}</tspan></text></g></g>')
         t += dur + PAUSE
     elif kind == "out":
         # colour the leading glyph + label blue, the rest muted
@@ -96,18 +96,17 @@ for i, (kind, text) in enumerate(SCRIPT + [("cursor", "")]):
         t += 0.12
     else:
         body.append(f'<g opacity="0"><set attributeName="opacity" to="1" begin="{t:.2f}s" fill="freeze"/>'
-                    f'<text x="{PAD}" y="{y}" fill="{LIME}">$</text>'
-                    f'<rect x="{PAD+20}" y="{y-14}" width="9" height="18" fill="{LIME}">'
+                    f'<text x="{PAD}" y="{y}" fill="{BLUE}">$</text>'
+                    f'<rect x="{PAD+20}" y="{y-14}" width="9" height="18" fill="{BLUE}">'
                     f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></rect></g>')
         t += PAUSE
 
 term = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Terminal: stauffer services — Strategy, Design, Engineering, Partnership">
 <defs>{"".join(defs)}
-<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="{BLUE}"/><stop offset="1" stop-color="{LIME}"/></linearGradient>
 </defs>
 <rect width="{W}" height="{H}" rx="14" fill="{NAVY}"/>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="13.5" fill="none" stroke="#1f3156"/>
-<rect width="{W}" height="3" rx="1.5" fill="url(#bar)"/>
+<rect width="{W}" height="3" rx="1.5" fill="{BLUE}"/>
 <circle cx="26" cy="24" r="6" fill="#ff5f57"/><circle cx="46" cy="24" r="6" fill="#febc2e"/><circle cx="66" cy="24" r="6" fill="#28c840"/>
 <text x="{W/2}" y="29" text-anchor="middle" fill="#6b7a96" font-family="{MONO}" font-size="13">stauffer — zsh</text>
 <g font-family="{MONO}" font-size="{FS}" xml:space="preserve">
