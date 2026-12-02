@@ -22,7 +22,7 @@ that look great, perform beautifully, and keep delivering long after launch day.
 
 ### ✨ What we do
 
-<img alt="Terminal listing Stauffer's services. Strategy: the clearest path from big ideas to real results. Design: thoughtful, on-brand, built for everyone. Engineering: fast, secure, accessible, made to last. Partnership: we stick around to evolve what we build." src="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/terminal.svg" width="100%">
+<picture><img alt="Terminal listing Stauffer's services. Strategy: the clearest path from big ideas to real results. Design: thoughtful, on-brand, built for everyone. Engineering: fast, secure, accessible, made to last. Partnership: we stick around to evolve what we build." src="https://raw.githubusercontent.com/Stauffer-Inc/.github/main/profile/assets/terminal.svg" width="100%"></picture>
 
 ### 🛠️ Our toolkit
 
