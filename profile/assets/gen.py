@@ -10,7 +10,7 @@ S, REST = re.findall(r'<path fill-rule="evenodd" clip-rule="evenodd" d="([^"]+)"
 BLUE, NAVY, LIME, LIGHT = "#3d69ff", "#08152c", "#d8ff62", "#eff3f6"
 REDUCED = "@media (prefers-reduced-motion: reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;fill-opacity:1!important;transform:none!important}}"
 
-def hero(bg, ink, dot, sub, accent):
+def hero(bg, ink, dot, sub):
     W, H, k = 1200, 340, 7.5          # wordmark is 97x20 → 727x150
     x0 = (W - 97 * k) / 2
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Stauffer — Creatively Engineering What's Next">
@@ -41,14 +41,13 @@ def hero(bg, ink, dot, sub, accent):
 <path pathLength="1" d="{S}"/>
 <path pathLength="1" d="{REST}"/>
 </g>
-<rect class="bar" x="{x0}" y="210" width="{97*k}" height="6" rx="3" fill="{accent}"/>
+<rect class="bar" x="{x0}" y="210" width="{97*k}" height="6" rx="3" fill="{BLUE}"/>
 <text class="tag" x="{W/2}" y="275" text-anchor="middle" fill="{sub}" font-family="'Space Grotesk',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="7">CREATIVELY ENGINEERING WHAT&#8217;S NEXT</text>
 </svg>
 '''
 
-(out / "hero-dark.svg").write_text(hero(NAVY, LIGHT, "#1b2a4a", "#9fb0cc", LIME))
-# Lime on light gray has no contrast; use brand blue for the bar in light mode.
-(out / "hero-light.svg").write_text(hero(LIGHT, NAVY, "#d0d4d6", "#4a5873", BLUE))
+(out / "hero-dark.svg").write_text(hero(NAVY, LIGHT, "#1b2a4a", "#9fb0cc"))
+(out / "hero-light.svg").write_text(hero(LIGHT, NAVY, "#d0d4d6", "#4a5873"))
 
 # ---- terminal -------------------------------------------------------------
 # (kind, text): "cmd" lines type out char by char, "out" lines appear whole, "" = blank.
