@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Stauffer — Creatively Engineering What's Next">
+<style>
+.wm path{fill:#08152c;fill-opacity:0;stroke:#3d69ff;stroke-width:.18;stroke-dasharray:1;stroke-dashoffset:1;
+  animation:draw 1.8s cubic-bezier(.65,0,.35,1) forwards, fill .9s ease 1.5s forwards}
+.wm path+path{animation-delay:.15s,1.6s}
+.bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow .7s cubic-bezier(.22,1,.36,1) 2.1s forwards}
+.tag{opacity:0;animation:up .8s ease 2.5s forwards}
+.glow{animation:pulse 6s ease-in-out infinite alternate}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fill{to{fill-opacity:1;stroke-width:0}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pulse{from{opacity:.35}to{opacity:.7}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;fill-opacity:1!important;transform:none!important}}
+</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d0d4d6"/></pattern>
+<radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3d69ff" stop-opacity=".45"/><stop offset="1" stop-color="#3d69ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#eff3f6" stop-opacity="0"/><stop offset="1" stop-color="#eff3f6"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="16" fill="#eff3f6"/>
+<rect width="1200" height="340" rx="16" fill="url(#dots)"/>
+<ellipse class="glow" cx="600.0" cy="140" rx="460" ry="170" fill="url(#g)"/>
+<rect y="220" width="1200" height="120" rx="16" fill="url(#fade)"/>
+<g class="wm" transform="translate(236.25 40) scale(7.5)">
+<path pathLength="1" d="M5.96119 19.6461C3.31798 19.6461 0.343535 18.0525 0.0366736 15.1008L0.0341515 15.0667L-0.0234375 13.9772L3.43863 13.9091L3.49537 14.751H3.5C3.59752 15.6556 4.86448 16.2164 5.98263 16.2164C7.23445 16.2164 8.5859 15.5636 8.5859 14.5098C8.5859 14.4131 8.56993 14.2937 8.53882 14.1558C8.39968 13.5366 7.21806 13.3689 5.91537 13.2382C4.13852 13.0587 0.446102 12.6862 0.141343 8.8715L0.139661 8.87234C0.0391958 7.69198 0.369176 6.54062 1.06907 5.63096C2.11618 4.27279 4.01452 3.42871 6.02382 3.42871C8.51738 3.42871 11.2249 4.79403 11.6541 7.84457L11.7571 8.57977L8.36858 8.71555L8.2471 8.1674C8.04238 7.2485 6.965 6.83655 5.98767 6.83655L5.93093 6.83697C5.20917 6.8521 4.26757 7.08246 3.80055 7.68357C3.58491 7.96143 3.56431 8.31915 3.58533 8.57136C3.64292 9.40283 4.50465 9.62688 6.29496 9.79376C7.77966 9.97956 11.2089 10.4075 11.934 13.4135C12.0139 13.8115 12.0568 14.2096 12.0568 14.5304C12.0568 17.7322 8.95708 19.6461 5.96119 19.6461Z"/>
+<path pathLength="1" d="M19.6889 19.5201H16.2394V6.92031H11.8164V3.57469H24.0913V6.92031H19.6889V19.5201ZM27.9493 12.5031H30.3819L29.1654 9.30584L27.9493 12.5031ZM36.7671 19.5201H33.0613L31.6636 15.8281H26.6643L25.2464 19.5201H21.5216L27.9161 3.38721H30.3727L36.7671 19.5201ZM42.4004 19.6664C39.4566 19.6664 36.3262 17.8441 36.3262 14.4682V3.5957H39.7971V14.4893C39.7971 15.7474 41.394 16.2165 42.4004 16.2165C43.3991 16.2165 44.9843 15.7419 44.9843 14.4682V3.5957H48.4539V14.4893C48.4539 17.7298 45.3765 19.6664 42.4004 19.6664ZM53.3032 19.5201H49.8529V3.57469H59.8952V6.96235H53.3032V9.97925H59.1444V13.2833H53.3032V19.5201ZM64.5036 19.5201H61.0537V3.57469H71.0952V6.96235H64.5036V9.97925H70.3445V13.2833H64.5036V19.5201ZM82.5046 19.5201H72.2533V3.5957H82.484V7.04642H75.7242V9.81237H82.3381V13.2833H75.7242V16.0702H82.5046V19.5201ZM87.4068 10.7716H89.9693C91.3337 10.7716 91.9475 9.83128 91.9475 8.89809C91.9475 7.97583 91.3337 7.04642 89.9693 7.04642H87.4068V10.7716ZM97.0002 19.5201H92.5112L87.4068 13.3753V19.5201H83.9775V3.57469H89.9693C93.5318 3.57469 95.3969 6.25278 95.3969 8.89809C95.3969 11.1327 94.1241 12.9625 92.1341 13.7293L97.0002 19.5201ZM93.4036 0.677161H92.9647V0.504395H94.027V0.677161H93.5936V2.41072H93.4036V0.677161ZM94.5003 0.504395H94.7941L95.4911 2.12697L96.1842 0.504395H96.4789V2.41072H96.2872V0.715834L95.5705 2.41072H95.4078L94.6911 0.715834V2.41072H94.5003V0.504395Z"/>
+</g>
+<rect class="bar" x="236.25" y="210" width="727.5" height="6" rx="3" fill="#3d69ff"/>
+<text class="tag" x="600.0" y="275" text-anchor="middle" fill="#4a5873" font-family="'Space Grotesk',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="7">CREATIVELY ENGINEERING WHAT&#8217;S NEXT</text>
+</svg>
